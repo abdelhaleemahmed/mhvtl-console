@@ -79,7 +79,12 @@ sudo systemctl restart mhvtl-gui
 
 ## Documentation
 
-Read them online, in English and Arabic:
+Watch the video series on YouTube, [System Archaeology](https://www.youtube.com/@SystemArchaeology): what a tape
+library is, how MHVTL pretends to be one, cartridges and barcodes, driving it
+from the terminal, exporting it over iSCSI with CHAP, and
+[the kernel leak it found](https://www.youtube.com/watch?v=QHd97sBsJcw).
+
+Read the guides online, in English and Arabic:
 
 - **[User Guide](https://abdelhaleemahmed.github.io/mhvtl-console/user/html/)**
   ([العربية](https://abdelhaleemahmed.github.io/mhvtl-console/user/html-ar/)) -
