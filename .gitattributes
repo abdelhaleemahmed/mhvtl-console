@@ -1,3 +1,5 @@
+* text=auto eol=lf
+
 # Treat Python files as text and ensure LF line endings in the repository
 *.py text eol=lf
 
